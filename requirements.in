@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+dtreeviz[all]
+matplotlib
+seaborn
+openpyxl
+comm
+debugpy
